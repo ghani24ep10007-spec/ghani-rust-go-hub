@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.sqlite
+*.db
+*.exe
+target/
+bin/
+data/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+[package]
+name = "ghani-security-guard"
+version = "2.0.0"
+edition = "2021"
+description = "Rust Cyber Security Guard, Constant-Time Private Auth, and Ecosystem Auditor (24EP10007)"
+
+[dependencies]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
